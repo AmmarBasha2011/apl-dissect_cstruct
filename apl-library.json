@@ -1,20 +1,20 @@
 {
-  "name": "dissect_cstruct",
-  "package": "dissect.cstruct",
-  "version": "1.0.0",
-  "title": "مكتبة dissect_cstruct — مكتبة dissect للغة APL للغة APL",
-  "description": "مكتبة dissect للغة APL. كلمات عربية للغة APL تلف حزمة dissect.",
-  "entry": "dissect_cstruct_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dissect.cstruct"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dissect_cstruct"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dissect_cstruct"
+ "name": "dissect_cstruct",
+ "package": "dissect.cstruct",
+ "version": "1.0.0",
+ "title": "مكتبة dissect_cstruct للغة APL",
+ "description": "مكتبة dissect للغة APL. كلمات عربية للغة APL تلف حزمة dissect.",
+ "entry": "dissect_cstruct_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dissect.cstruct"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dissect_cstruct"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dissect_cstruct"
 }
